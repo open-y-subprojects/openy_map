@@ -12,3 +12,4 @@ dependencies:
   - geolocation_google_maps:geolocation_google_maps
   - openy_upgrade_tool:openy_upgrade_tool
   - drupal:y_branch
+upgrade_tool_tracked: true
