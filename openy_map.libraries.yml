@@ -1,25 +1,31 @@
 openy_map:
-  version: 1.2
-  js:
-    js/map.js: {}
+  version: 1.5
   css:
     component:
       css/map.css: {}
+      css/multiselect.css: {}
   dependencies:
-    - core/jquery
-    - core/once
-    - jquery_ui_autocomplete/autocomplete
-    - core/drupal
-    - core/drupalSettings
-    - openy_map/jquery.multiselect
+    - openy_map/map
 
-jquery.multiselect:
+map:
   version: 1.0
   js:
-    js/jquery.multiselect.js: {}
+    js/map.js: {}
+  dependencies:
+    - core/once
+    - openy_map/suggest
+    - core/drupal
+    - core/drupalSettings
+
+suggest:
+  version: 1.0
+  js:
+    js/suggest.js: {}
   css:
     component:
-      css/jquery.multiselect.css: {}
+      css/suggest.css: {}
+  dependencies:
+    - core/drupal
 
 gmaps:
   js:
