@@ -43,7 +43,7 @@ function _openy_map_absolutize_config_icon_urls() {
     ->set('type_icons.branch', $branch_icon)
     ->set('type_icons.camp', $camp_icon)
     ->set('type_icons.facility', $facility_icon)
-    ->save(TRUE);
+    ->save();
 }
 
 /**
@@ -59,7 +59,7 @@ function _openy_map_set_default_location() {
   if (!empty($countries[$default_country])) {
     $config_factory->getEditable('openy_map.settings')
       ->set('leaflet.location', $countries[$default_country])
-      ->save(TRUE);
+      ->save();
   }
 }
 
@@ -80,7 +80,7 @@ function openy_map_update_8002() {
   $config_factory->getEditable('openy_map.settings')
     ->set('map_engine', 'gmaps')
     ->set('leaflet.base_layer', 'Wikimedia')
-    ->save(TRUE);
+    ->save();
 
   _openy_map_absolutize_config_icon_urls();
   _openy_map_set_default_location();
@@ -126,8 +126,8 @@ function openy_map_update_8006() {
   $openy_map_config_leaflet_base_layer = $config_factory->getEditable('openy_map.settings')->get('leaflet.base_layer');
   if ($openy_map_config_leaflet_base_layer == 'Wikimedia'){
     $config_factory->getEditable('openy_map.settings')
-    ->set('leaflet.base_layer', 'OpenStreetMap.Mapnik')
-    ->save(TRUE);
+      ->set('leaflet.base_layer', 'OpenStreetMap.Mapnik')
+      ->save();
   }
 }
 
@@ -145,7 +145,7 @@ function openy_map_update_8008() {
   $config_factory = \Drupal::configFactory();
   $config_factory->getEditable('openy_map.settings')
     ->set('distance_limit_units', 'ml')
-    ->save(TRUE);
+    ->save();
 }
 
 /**
