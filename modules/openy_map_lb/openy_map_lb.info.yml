@@ -7,3 +7,4 @@ package: 'YMCA Website Services'
 dependencies:
   - openy_map
   - y_lb
+upgrade_tool_tracked: true
