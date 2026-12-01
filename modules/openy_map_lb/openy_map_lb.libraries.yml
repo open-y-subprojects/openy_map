@@ -1,25 +1,16 @@
 openy_map:
-  version: 1.0.24
-  js:
-    assets/js/map.js: { preprocess: true }
+  version: 1.0.27
   css:
     component:
       assets/css/openy-map-lb.css: { preprocess: true }
   dependencies:
-    - core/jquery
-    - core/once
-    - jquery_ui_autocomplete/autocomplete
-    - core/drupal
-    - core/drupalSettings
-    - openy_map/jquery.multiselect
+    - openy_map/map
 
 hours_today:
-  version: 1.0.0
+  version: 1.0.1
   js:
     assets/js/hours_today.js: { minified: false  }
   dependencies:
-    - core/jquery
-    - core/once
     - core/drupal
     - core/drupalSettings
     - openy_map_lb/moment

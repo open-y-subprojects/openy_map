@@ -4,8 +4,6 @@
   "description": "Open Y LB map library",
   "main": "map.js",
   "scripts": {
-    "build": "webpack --config webpack.config.js --mode=production",
-    "dev": "webpack --config webpack.config.js --mode=development --watch",
     "css:compile": "node-sass --include-path node_modules/bootstrap/scss --importer node_modules/node-sass-magic-importer/dist/cli.js ./scss/openy-map-lb.scss -o ../css",
     "css:prefix": "postcss --use autoprefixer -b '> 10%' ../css/*.css -r",
     "css:build": "npm run css:compile && npm run css:prefix",

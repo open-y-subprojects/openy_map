@@ -3,6 +3,14 @@
     box-sizing: border-box;
 }
 
+.ms-options-wrap {
+    position: relative;
+}
+
+.ms-options-wrap > .ms-options[hidden] {
+    display: none;
+}
+
 .ms-options-wrap > button:focus,
 .ms-options-wrap > button {
     position: relative;
